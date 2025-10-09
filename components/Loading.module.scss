@@ -1,0 +1,163 @@
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.terminal-preloader {
+  width: 90%;
+  max-width: 800px;
+  height: auto;
+  max-height: 500px;
+  padding: 1rem 0;
+  position: relative;
+  overflow: hidden;
+  display: block;
+  opacity: 1;
+}
+
+.terminal-container {
+  position: relative;
+  height: 350px;
+  margin-top: 30px;
+  overflow: hidden;
+  padding: 10px;
+}
+
+.terminal-line {
+  position: absolute;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 100%;
+  left: 0;
+  padding-left: 10px;
+  text-indent: 0;
+  margin-left: 0;
+  opacity: 1;
+  font-family: Arial, sans-serif;
+  font-weight: 300;
+
+  .highlight,
+  .faded {
+    display: inline-block;
+    padding-left: 0;
+    margin-left: 0;
+    text-indent: 0;
+  }
+
+  span {
+    padding-left: 0;
+    margin-left: 0;
+    text-indent: 0;
+    font-family: Arial, sans-serif;
+  }
+}
+
+.highlight {
+  color: #fff;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.faded {
+  opacity: 0.5;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.border-top,
+.border-bottom {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+  font-size: 0.75rem;
+  color: #fff;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.border-top {
+  top: 0;
+}
+
+.border-bottom {
+  bottom: 0;
+}
+
+.progress-line {
+  position: absolute;
+  top: 135px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  margin-left: 0;
+  text-indent: 0;
+}
+
+.progress-label {
+  font-weight: 400;
+  margin-right: 10px;
+  font-size: 0.9rem;
+  padding-left: 0;
+  margin-left: 0;
+  text-indent: 0;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.progress-container {
+  width: 200px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #fff;
+  transition: none;
+}
+
+@media (max-width: 768px) {
+  .terminal-preloader {
+    width: 95%;
+    max-width: 100%;
+  }
+
+  .terminal-line {
+    font-size: 0.75rem;
+  }
+
+  .progress-container {
+    width: 150px;
+  }
+
+  .border-top,
+  .border-bottom {
+    font-size: 0.65rem;
+  }
+}

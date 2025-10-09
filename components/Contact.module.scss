@@ -1,0 +1,292 @@
+.contactSection {
+  width: 100%;
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden; // prevent horizontal scroll
+  box-sizing: border-box;
+}
+
+.contactContainer {
+  width: 100%;
+  padding: clamp(16px, 3vw, 30px);
+  // padding: 30px;
+  margin: 0 auto; // center container
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  box-sizing: border-box;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+}
+
+// Left Section
+.contactLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  width: 100%;
+}
+
+.heroTitle {
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0;
+    text-transform: uppercase;
+    color: #fff;
+  }
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  a {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: #ff4d00;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+    word-wrap: break-word;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  .email {
+    font-weight: 500;
+  }
+
+  .phone {
+    font-weight: 400;
+  }
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.formLabel {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+.formWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formInput,
+.formTextarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 12px 0;
+  font-size: 14px;
+  font-family: inherit;
+  letter-spacing: 0.05em;
+  transition: border-color 0.3s ease;
+  width: 100%;
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  &:focus {
+    outline: none;
+    border-bottom-color: rgba(255, 255, 255, 0.6);
+  }
+}
+
+.formTextarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submitButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 14px 28px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: fit-content;
+  border-radius: 4px;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    gap: 14px;
+
+    .arrowIcon {
+      transform: translateX(4px);
+    }
+  }
+}
+
+.arrowIcon {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+// Right Section
+.contactRight {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding-top: 40px;
+  width: 100%;
+  box-sizing: border-box;
+
+  @media (max-width: 1024px) {
+    padding-top: 0;
+    text-align: left;
+  }
+}
+
+.locationInfo {
+  text-align: right;
+
+  @media (max-width: 1024px) {
+    text-align: left;
+  }
+}
+
+.coordinates {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.05em;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  word-wrap: break-word;
+
+  &:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0;
+  color: #fff;
+}
+
+.sectionSubtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0;
+}
+
+.socialList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  word-wrap: break-word;
+
+  li {
+    margin: 0;
+  }
+}
+
+.socialLink {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+
+  &:hover {
+    color: #fff;
+    transform: translateX(4px);
+  }
+}
+
+.addressGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+
+  &:first-of-type {
+    margin-top: 0;
+  }
+}
+
+.addressLabel {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.addressText {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  margin: 0;
+  word-wrap: break-word;
+}
+
+// Media Queries tambahan buat very small screens
+@media (max-width: 480px) {
+  .heroTitle h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  .formRow {
+    gap: 16px;
+  }
+
+  .submitButton {
+    padding: 12px 20px;
+  }
+}
+
+
