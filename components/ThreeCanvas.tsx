@@ -8,7 +8,6 @@ import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment
 import { useControls, Leva } from "leva";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -129,7 +128,7 @@ function CameraController({
   lerpSpeed: number;
 }) {
   const { camera } = useThree();
-  const controlsRef = useRef<OrbitControlsImpl>(null);
+  const controlsRef = useRef<any>(null);
   const scrollProgress = useRef(0);
   const isUpdatingFromLeva = useRef(false);
   const stRef = useRef<ScrollTrigger | null>(null);
