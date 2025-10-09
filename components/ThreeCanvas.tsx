@@ -128,19 +128,17 @@ function CameraController({
   lerpSpeed: number;
 }) {
   const { camera } = useThree();
-  const controlsRef = useRef<any>();
+  const controlsRef = useRef<OrbitControls>(null);
   const scrollProgress = useRef(0);
   const isUpdatingFromLeva = useRef(false);
   const stRef = useRef<ScrollTrigger | null>(null);
 
-  // Hanya buat dev mode
-  const [{ x, y, z }, set] = devMode
-    ? useControls("Camera Position", () => ({
-        x: { value: camera.position.x, min: -10, max: 10, step: 0.01 },
-        y: { value: camera.position.y, min: -10, max: 10, step: 0.01 },
-        z: { value: camera.position.z, min: -10, max: 10, step: 0.01 },
-      }))
-    : [{ x: camera.position.x, y: camera.position.y, z: camera.position.z }, () => {}];
+  // Always call useControls but conditionally use the values
+  const [{ x, y, z }] = useControls("Camera Position", () => ({
+    x: { value: camera.position.x, min: -10, max: 10, step: 0.01 },
+    y: { value: camera.position.y, min: -10, max: 10, step: 0.01 },
+    z: { value: camera.position.z, min: -10, max: 10, step: 0.01 },
+  }));
 
   const cameraWaypoints = [
     { x: 0, y: 0, z: 5 },
@@ -170,7 +168,7 @@ function CameraController({
     return () => {
       if (stRef.current) stRef.current.kill();
     };
-  }, []);
+  }, [cameraWaypoints.length]);
 
   useFrame(() => {
     if (lockToScroll) {
@@ -222,20 +220,16 @@ function CameraController({
 export default function ThreeCanvas() {
   const [cameraPos, setCameraPos] = useState({ x: 0, y: 0, z: 5 });
 
-  // Hanya buat dev mode
-  const rotationParams = devMode
-    ? useControls("Rotation", {
-        autoRotate: false,
-        rotationSpeed: { value: 0.5, min: 0, max: 7 },
-      })
-    : { autoRotate: false, rotationSpeed: 0.5 };
+  // Always call useControls but conditionally use the values
+  const rotationParams = useControls("Rotation", {
+    autoRotate: false,
+    rotationSpeed: { value: 0.5, min: 0, max: 7 },
+  });
 
-  const cameraLockParams = devMode
-    ? useControls("Camera Lock", {
-        lockToScroll: { value: true, label: "Lock to Scroll" },
-        lerpSpeed: { value: 0.08, min: 0.01, max: 0.3, step: 0.01, label: "Smoothness" },
-      })
-    : { lockToScroll: true, lerpSpeed: 0.08 };
+  const cameraLockParams = useControls("Camera Lock", {
+    lockToScroll: { value: true, label: "Lock to Scroll" },
+    lerpSpeed: { value: 0.08, min: 0.01, max: 0.3, step: 0.01, label: "Smoothness" },
+  });
 
   useEffect(() => {
     const onLoadRefresh = () => {

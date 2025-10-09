@@ -1,15 +1,18 @@
 "use client";
 
 import styles from "./About.module.scss";
+import Image from 'next/image';
 
 export default function About() {
     return (
         <section className={styles.aboutSection}>
             <div className={styles.leftSide}>
-                <img
+                <Image
                     src="/ihz-grey.png"
                     alt="Profile"
                     className={styles.profileImage}
+                    width={300}
+                    height={300}
                 />
             </div>
 

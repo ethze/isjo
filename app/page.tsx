@@ -2,10 +2,10 @@
 import ThreeCanvas from '@/components/ThreeCanvas';
 import styles from "./page.module.scss";
 import About from '@/components/About';
-import Cinematic from '@/components/Cinematic';
 import Project from '@/components/Project';
 import Contact from '@/components/Contact';
 import LoadingTerminal from '@/components/LoadingTerminal';
+import Image from 'next/image';
 
 export default function Page() {
     return (
@@ -39,10 +39,12 @@ export default function Page() {
 
                     <div className={styles.bottomSection}>
                         <div className={styles.bottomLogo}>
-                            <img
+                            <Image
                                 src="/setiaji-text-dot.png"
                                 alt="Setiaji Logo"
                                 className={styles.logoImage}
+                                width={200}
+                                height={50}
                             />
                         </div>
 

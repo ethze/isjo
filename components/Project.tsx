@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import styles from "./Project.module.scss";
+import Image from 'next/image';
 
 const projects = [
   { id: 1, title: "PROJECT AAA", category: "3D", media: "/project/out_1.mp4" },
@@ -118,7 +119,7 @@ export default function Project() {
                   className={styles.video}
                 />
               ) : (
-                <img src={p.media} alt={p.title} />
+                <Image src={p.media} alt={p.title} width={400} height={300} />
               )}
             </div>
             <div className={styles.projectInfo}>

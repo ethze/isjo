@@ -5,7 +5,7 @@ import gsap from 'gsap';
 import styles from './LoadingTerminal.module.scss';
 
 // Dynamic import for ScrambleTextPlugin
-let ScrambleTextPlugin: any;
+let ScrambleTextPlugin: typeof import('gsap/ScrambleTextPlugin').ScrambleTextPlugin | undefined;
 if (typeof window !== 'undefined') {
   import('gsap/ScrambleTextPlugin').then((module) => {
     ScrambleTextPlugin = module.ScrambleTextPlugin;

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Cursor from "../components/ui/cursor/Cursor";
 import LenisScrollProvider from "../utils/Lenis";
 
 

@@ -74,14 +74,14 @@ export default function LoadingTerminal() {
           return 100;
         }
 
-        // makin cepat di akhir (efek “boost”)
+        // makin cepat di akhir (efek "boost")
         const step = p < 70 ? Math.random() * 5 + 2 : Math.random() * 10 + 6;
         return Math.min(p + step, 100);
       });
     }, 50); // interval cepat tiap 50ms
 
     return () => clearInterval(progInterval);
-  }, []);
+  }, [terminalLogs]);
 
   return (
     <div ref={loadingRef} className={styles.loadingContainer}>
