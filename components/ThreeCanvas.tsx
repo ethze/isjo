@@ -128,7 +128,7 @@ function CameraController({
   lerpSpeed: number;
 }) {
   const { camera } = useThree();
-  const controlsRef = useRef<any>(null);
+  const controlsRef = useRef<React.ElementRef<typeof OrbitControls>>(null);
   const scrollProgress = useRef(0);
   const isUpdatingFromLeva = useRef(false);
   const stRef = useRef<ScrollTrigger | null>(null);
