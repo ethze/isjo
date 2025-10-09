@@ -9,37 +9,37 @@ export default function LoadingTerminal() {
   const [logs, setLogs] = useState<string[]>([]);
   const loadingRef = useRef<HTMLDivElement | null>(null);
 
-  const terminalLogs = [
-    "Initializing renderer pipeline...",
-    "Compiling shaders (vertex.glsl, fragment.glsl)...",
-    "Establishing secure connection to CDN...",
-    "Requesting core bundles (app_layout.js, three.min.js)...",
-    "Fetching user configuration (GET /api/config)...",
-    "Loading dynamic textures from /assets/textures/...",
-    "Downloading font atlas...",
-    "Loading WebGL extensions...",
-    "Optimizing render targets...",
-    "Parsing environment maps...",
-    "Fetching HDR background (room_env_2k.hdr)...",
-    "Requesting animation mixer data...",
-    "Applying color correction LUT...",
-    "Preloading post-processing passes...",
-    "Downloading model geometry (main_scene.glb)...",
-    "Fetching materials metadata...",
-    "Loading vertex buffers...",
-    "Decoding Draco-compressed meshes...",
-    "Parsing PBR materials...",
-    "Uploading textures to GPU...",
-    "Compiling final render graph...",
-    "Finalizing asset cache...",
-    "Warming up physics engine...",
-    "Setting up scene lighting...",
-    "Ready: initializing render loop...",
-    "Rendering first frame...",
-    "System stable. Loading complete.",
-  ];
-
   useEffect(() => {
+    const terminalLogs = [
+      "Initializing renderer pipeline...",
+      "Compiling shaders (vertex.glsl, fragment.glsl)...",
+      "Establishing secure connection to CDN...",
+      "Requesting core bundles (app_layout.js, three.min.js)...",
+      "Fetching user configuration (GET /api/config)...",
+      "Loading dynamic textures from /assets/textures/...",
+      "Downloading font atlas...",
+      "Loading WebGL extensions...",
+      "Optimizing render targets...",
+      "Parsing environment maps...",
+      "Fetching HDR background (room_env_2k.hdr)...",
+      "Requesting animation mixer data...",
+      "Applying color correction LUT...",
+      "Preloading post-processing passes...",
+      "Downloading model geometry (main_scene.glb)...",
+      "Fetching materials metadata...",
+      "Loading vertex buffers...",
+      "Decoding Draco-compressed meshes...",
+      "Parsing PBR materials...",
+      "Uploading textures to GPU...",
+      "Compiling final render graph...",
+      "Finalizing asset cache...",
+      "Warming up physics engine...",
+      "Setting up scene lighting...",
+      "Ready: initializing render loop...",
+      "Rendering first frame...",
+      "System stable. Loading complete.",
+    ];
+
     let i = 0;
 
     const pushNextLog = () => {
@@ -81,7 +81,7 @@ export default function LoadingTerminal() {
     }, 50); // interval cepat tiap 50ms
 
     return () => clearInterval(progInterval);
-  }, [terminalLogs]);
+  }, []);
 
   return (
     <div ref={loadingRef} className={styles.loadingContainer}>

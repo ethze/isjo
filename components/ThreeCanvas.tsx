@@ -5,7 +5,7 @@ import { OrbitControls, useGLTF } from "@react-three/drei";
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { useControls } from "leva";
+import { useControls, Leva } from "leva";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -82,7 +82,7 @@ function EnhancedLights() {
     <>
       <ambientLight intensity={0.45} color="#ffffff" />
       <hemisphereLight
-        skyColor={"#dfe9ff"}
+        color={"#dfe9ff"}
         groundColor={"#1b1b1b"}
         intensity={0.55}
       />
@@ -241,6 +241,7 @@ export default function ThreeCanvas() {
 
   return (
     <>
+      <Leva hidden={!devMode} />
       <div
         style={{
           position: "fixed",
@@ -310,4 +311,3 @@ export default function ThreeCanvas() {
     </>
   );
 }
-

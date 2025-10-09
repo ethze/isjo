@@ -43,8 +43,8 @@ export default function Page() {
                                 src="/setiaji-text-dot.png"
                                 alt="Setiaji Logo"
                                 className={styles.logoImage}
-                                width={200}
-                                height={50}
+                                width={2000}
+                                height={500}
                             />
                         </div>
 
