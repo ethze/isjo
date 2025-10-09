@@ -66,28 +66,28 @@ export default function About() {
                         </ul>
                     </div>
 
-                    <div className={styles.section}>
-                        <h3 className={styles.sectionNumber}>002</h3>
-                        <div className={styles.sectionTitle}>Awards & Recognitions</div>
-                        <ul className={styles.list}>
-                            <li>
-                                <strong>Statera Rebrand</strong>
-                                <span>SOTD – Awwwards</span>
-                            </li>
-                            <li>
-                                <strong>Kōri Cold Brew Website</strong>
-                                <span>SOTD – CSS Design Awards</span>
-                            </li>
-                            <li>
-                                <strong>NOIR Studio®</strong>
-                                <span>Mobile of the Day – FWA</span>
-                            </li>
-                            <li>
-                                <strong>Asterix Dashboard</strong>
-                                <span>SOTD – Awwwards</span>
-                            </li>
-                        </ul>
-                    </div>
+                    {/* <div className={styles.section}> */}
+                    {/*     <h3 className={styles.sectionNumber}>002</h3> */}
+                    {/*     <div className={styles.sectionTitle}>Awards & Recognitions</div> */}
+                    {/*     <ul className={styles.list}> */}
+                    {/*         <li> */}
+                    {/*             <strong>Statera Rebrand</strong> */}
+                    {/*             <span>SOTD – Awwwards</span> */}
+                    {/*         </li> */}
+                    {/*         <li> */}
+                    {/*             <strong>Kōri Cold Brew Website</strong> */}
+                    {/*             <span>SOTD – CSS Design Awards</span> */}
+                    {/*         </li> */}
+                    {/*         <li> */}
+                    {/*             <strong>NOIR Studio®</strong> */}
+                    {/*             <span>Mobile of the Day – FWA</span> */}
+                    {/*         </li> */}
+                    {/*         <li> */}
+                    {/*             <strong>Asterix Dashboard</strong> */}
+                    {/*             <span>SOTD – Awwwards</span> */}
+                    {/*         </li> */}
+                    {/*     </ul> */}
+                    {/* </div> */}
                 </div>
             </div>
         </section>
