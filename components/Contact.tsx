@@ -202,8 +202,8 @@ const Contact: React.FC = () => {
             <div className={styles.addressGroup}>
               {/* <p className={styles.addressLabel}>Visit us</p> */}
               <p className={styles.addressText}>
-                24 De La Thanh Street, Dong Da<br />
-                District, Hanoi City, Vietnam.
+                sawangan<br />
+                macet
               </p>
             </div>
             {/* <div className={styles.addressGroup}> */}

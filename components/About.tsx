@@ -11,8 +11,8 @@ export default function About() {
                     src="/ihz-grey.png"
                     alt="Profile"
                     className={styles.profileImage}
-                    width={300}
-                    height={300}
+                    width={2000}
+                    height={2000}
                 />
             </div>
 
