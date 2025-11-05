@@ -5,11 +5,11 @@ import styles from "./Project.module.scss";
 import Image from 'next/image';
 
 const projects = [
-  { id: 1, title: "PROJECT AAA", category: "3D", media: "/project/out_1.mp4" },
-  { id: 2, title: "PROJECT BBB", category: "VIDEO EDITOR", media: "/project/out_2.mp4" },
-  { id: 3, title: "PROJECT CCC", category: "DRONE", media: "/project/out_3.mp4" },
-  { id: 4, title: "PROJECT DDD", category: "VISUAL JOCKEY", media: "/project/out_4.mp4" },
-  { id: 5, title: "PROJECT EEE", category: "3D", media: "/project/out_5.mp4" },
+  { id: 1, title: "GRADUATION SCHOOL", category: "VIDEO EDITING", media: "/project/out_1.mp4" },
+  { id: 2, title: "DOCUMENTATION RAKER EVENT", category: "VISUAL JOCKEY", media: "/project/out_2.mp4" },
+  { id: 3, title: "ASIGNMENT PROJECT ", category: "DOCUMENTATION", media: "/project/out_3.mp4" },
+  { id: 4, title: "PROJECT ANIMATION", category: "3D ANIMATION", media: "/project/out_4.mp4" },
+  { id: 5, title: "DRONE PROJECT", category: "DRONE", media: "/project/out_5.mp4" },
 ];
 
 const categories = ["3D", "DRONE", "VIDEO EDITOR", "VISUAL JOCKEY"];

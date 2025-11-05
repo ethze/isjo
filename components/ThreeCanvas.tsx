@@ -14,7 +14,7 @@ gsap.registerPlugin(ScrollTrigger);
 const devMode = false;
 
 function Model() {
-  const { scene } = useGLTF("/model.glb");
+  const { scene } = useGLTF("/azar.glb");
 
   useEffect(() => {
     scene.traverse((child) => {
