@@ -66,6 +66,16 @@ export default function About() {
                                 <strong>Editor – Bumper Wisuda</strong>
                                 <span>TM NEWS (TMCS)</span>
                             </li>
+                            <li>
+                                {/* <span>since 2026</span> */}
+                                <strong>Editor - Since 2026</strong>
+                                <span>Shutt Shoot</span>
+                            </li>
+                            <li>
+                                {/* <span>2018 – 2020</span> */}
+                                <strong>Editor – Since 2026</strong>
+                                <span>Lapak.corp</span>
+                            </li>
                         </ul>
                     </div>
 
